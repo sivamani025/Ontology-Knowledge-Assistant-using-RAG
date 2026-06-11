@@ -1,0 +1,26 @@
+# Virtual Environments
+.venv/
+venv/
+.rag/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# FAISS Index
+vectorstore/
+
+# Evaluation Outputs
+evaluation_results.csv
+
+# OS Files
+.DS_Store
+Thumbs.db
